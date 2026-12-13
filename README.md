@@ -1,54 +1,27 @@
-# Rehan
+![Rehan — Computer science student in Chandigarh](assets/orbit.svg)
 
-CSE student • Chandigarh
+I’m Rehan, a computer science student in Chandigarh. I like figuring out how things work, from the way a music player remembers my layout to how much of a film I get to see in IMAX.
 
-Projects, experiments, notes, and whatever I'm currently learning.
+### Things I’ve built
 
-## Skills & Technologies
+**[ScreenScope ↗](https://cap-rehan.github.io/screenScope/)** · `Three.js` · [Source](https://github.com/Cap-Rehan/screenScope)<br>
+Scroll through a 3D cinema and watch the same shot change as the screen switches between widescreen and IMAX.
 
-### Languages
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,javascript,html,css,bash&perline=7" />
-</p>
+**[WordQuest](https://github.com/Cap-Rehan/wordQuest)**　`C` `TCP`<br>
+Two players, two terminals, one hidden word. The server keeps track of turns, guesses and scores.
 
-### Tools & Platforms
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,neovim,vscode,cmake,docker,linux,apple&perline=8" />
-</p>
+### What I’ve been learning
 
-### Data & Machine Learning
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,opencv&perline=3" />
-</p>
+**[Agents](https://github.com/Cap-Rehan/agents)** · `Python`<br>
+I used this repo to trace how a coding agent calls an LLM, runs a tool the model requests, and sends the result back for the next step.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=matplotlib&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
-</p>
+### Open source
 
-### Also Working With
-- `AI / LLMs` · `REST APIs` · `Prompt Engineering` · `Context Engineering`  
-- `macOS` · `Linux` · `Shell Scripting` · `CLI Tooling`  
-- `Git Workflows` · `System Configuration`
+**[Metrolist](https://github.com/MetrolistGroup/Metrolist)** · Two merged changes
 
-### Beyond code
+- [#6033](https://github.com/MetrolistGroup/Metrolist/pull/6033) · The desktop app now remembers the widths you set for the queue and lyrics panels.
+- [#6034](https://github.com/MetrolistGroup/Metrolist/pull/6034) · Added an explanation of how romanization differs from translation in the lyrics settings.
 
-- Cinema lover
-> "There is some good in this world, and it's worth fighting for."
+### Languages & tools
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Cap-Rehan/Cap-Rehan/output/github-contribution-grid-snake-dark.svg?v=7"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Cap-Rehan/Cap-Rehan/output/github-contribution-grid-snake.svg?v=7"
-  />
-  <img
-    alt="github contribution snake"
-    src="https://raw.githubusercontent.com/Cap-Rehan/Cap-Rehan/output/github-contribution-grid-snake.svg?v=7"
-  />
-</picture>
+![C, C++, Python, TypeScript, JavaScript, React, Git, Docker, Linux and Neovim](assets/tools.svg)
