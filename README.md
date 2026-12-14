@@ -17,10 +17,16 @@ I followed a coding agent through one loop. What does the LLM ask for? Which fun
 
 ### `~/open-source`
 
-Two changes I contributed to **[Metrolist](https://github.com/MetrolistGroup/Metrolist)**
+**[Metrolist](https://github.com/MetrolistGroup/Metrolist)** · Two merged changes
 
 - [#6033](https://github.com/MetrolistGroup/Metrolist/pull/6033) · Remember the widths of the desktop queue and lyrics panels.
 - [#6034](https://github.com/MetrolistGroup/Metrolist/pull/6034) · Explain romanization in the lyrics settings.
+
+**[SQLFluff](https://github.com/sqlfluff/sqlfluff)** · [#9468](https://github.com/sqlfluff/sqlfluff/pull/9468)<br>
+Document the `any` layout spacing option with a runnable `.sqlfluff` example.
+
+**[PoseStudio](https://github.com/PoseStudio/PoseStudio)** · `C++` `Qt` · [#110](https://github.com/PoseStudio/PoseStudio/pull/110)<br>
+Wire up `Help → Tutorials` to the built-in manual and add the `Help → Support` dialog for the 3D character app.
 
 ### `~/tools`
 
